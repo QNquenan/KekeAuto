@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         可可英语自动答题
 // @namespace    https://bbs.tampermonkey.net.cn/
-// @version      0.2.3
+// @version      0.2.4
 // @description  可可英语自动答题，带悬浮控制面板、暂停、连关
 // @author       江禾
 // @license      MIT
@@ -261,12 +261,11 @@
         for (const opt of options) {
             const t = opt.textContent.trim();
 
-            let f;
-            if (isMeaningMode) {
+            // 优先按单词头匹配（始终尝试，因为"看单词选解释"的选项仍含英文单词）
+            let f = sortedWords.find(k => t.startsWith(k.word));
+            // 未命中且是释义类题型 → 回退到释义相似度匹配
+            if (!f && isMeaningMode) {
                 f = matchByMeaning(t, sortedWords);
-            } else {
-                // 「根据例句选单词」— 选项以英文单词开头
-                f = sortedWords.find(k => t.startsWith(k.word));
             }
             if (f) {
                 guiMatch(`✅ 匹配: "${f.word}" → "${t}"`);

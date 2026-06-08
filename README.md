@@ -1,3 +1,5 @@
+![KekeAuto](https://socialify.git.ci/QNquenan/KekeAuto/image?custom_description=%E5%8F%AF%E5%8F%AF%E8%8B%B1%E8%AF%AD%E8%87%AA%E5%8A%A8%E7%AD%94%E9%A2%98+%7C+%E6%90%BA%E6%82%AC%E6%B5%AE%E9%9D%A2%E6%9D%BF%E3%80%81%E8%87%AA%E5%8A%A8%E8%BF%9E%E5%85%B3%E7%9A%84+Tampermonkey+%E8%84%9A%E6%9C%AC&description=1&font=JetBrains+Mono&forks=1&issues=1&language=1&name=1&owner=1&pattern=Brick+Wall&pulls=1&stargazers=1&theme=Light)
+
 # 🎧 可可英语自动答题
 
 Tampermonkey 用户脚本，为[可可英语背单词](https://bdc.kekenet.com/)提供自动答题功能。
